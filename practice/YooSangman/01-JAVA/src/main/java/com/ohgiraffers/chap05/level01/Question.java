@@ -12,8 +12,8 @@ public class Question {
          * -- 출력 예시 --
          * 저장된 값: 1 2 3 4 5
          * */
-        //arrayMethod.arrayIntMethod();
-        //System.out.println();
+        arrayMethod.arrayIntMethod();
+        System.out.println();
 
         /* Q2. 5개의 정수를 입력받아 배열에 저장한 후, 저장된 값을 거꾸로 출력하세요.
          *
@@ -23,8 +23,8 @@ public class Question {
          * -- 출력 예시 --
          * 저장된 값 (거꾸로): 5 4 3 2 1
          * */
-        //arrayMethod.arrayIntReverseMethod();
-        //System.out.println();
+        arrayMethod.arrayIntReverseMethod();
+        System.out.println();
 
         /* Q3. 배열을 "선언과 동시에 초기화" 하는 방식과 "선언만 하고 자동 기본값으로 두는" 방식을
          *  비교하는 문제입니다.
