@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/chap01-literal-and-variable-lecture-source" />
+        <option name="gradleJvm" value="ojdkbuild-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/chap01-literal-and-variable-lecture-source" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/chap03-method-api-lecture-source" />
+        <option name="gradleJvm" value="ojdkbuild-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/chap03-method-api-lecture-source" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/chap04-control-flow-lecture-source" />
+        <option name="gradleJvm" value="ojdkbuild-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/chap04-control-flow-lecture-source" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/chap05-array-lecture-source" />
+        <option name="gradleJvm" value="ojdkbuild-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/chap05-array-lecture-source" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/practice/YooSangman/01-JAVA" />
+        <option name="gradleJvm" value="ojdkbuild-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/practice/YooSangman/01-JAVA" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
