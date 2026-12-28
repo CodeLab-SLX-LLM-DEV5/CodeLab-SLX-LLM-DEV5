@@ -54,8 +54,8 @@ public class Question {
 
         int[] intArr2 = intArr;
         System.out.print("두 번째 배열 값 (복사 후): ");
-        for (int i = 0; i < intArr2.length; i++) {
-            System.out.print(intArr2[i]+" ");
+        for (int item : intArr2) {
+            System.out.print(item + " ");
         }
         System.out.println();
     }
