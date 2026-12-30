@@ -1,5 +1,3 @@
-package main.java.com.ohgiraffers.chap06.level01;
-
 public class Question {
 
     public static void main(String[] args) {
