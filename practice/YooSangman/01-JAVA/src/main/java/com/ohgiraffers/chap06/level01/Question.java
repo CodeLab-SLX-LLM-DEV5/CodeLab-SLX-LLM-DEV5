@@ -1,3 +1,7 @@
+package main.java.com.ohgiraffers.chap06.level01;
+
+import main.java.com.ohgiraffers.chap06.level01.Person;
+
 public class Question {
 
     public static void main(String[] args) {
