@@ -1,9 +1,10 @@
-package com.ohgiraffers.chap06.level01;
+package main.java.com.ohgiraffers.chap06.level01;
+
+import main.java.com.ohgiraffers.chap06.level01.Person;
 
 public class Question {
 
     public static void main(String[] args) {
-
         /* Q1. 다음 조건에 맞는 사용자 정의 자료형(클래스)을 작성하고, 인스턴스를 생성하여 필드를 출력하세요.
          *
          * 복습 포인트:
@@ -20,10 +21,7 @@ public class Question {
          * 나이: 20
          * */
         Person person = new Person();
-        person.setName("홍길동");
-        person.setAge(20);
-
-        System.out.println("이름 : " + person.getName());
-        System.out.println("나이 : " + person.getAge());
+        System.out.println("이름: " + person.name);
+        System.out.println("나이: " + person.age);
     }
 }
