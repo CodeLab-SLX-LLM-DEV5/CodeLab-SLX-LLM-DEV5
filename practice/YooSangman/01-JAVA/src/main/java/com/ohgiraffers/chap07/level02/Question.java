@@ -1,7 +1,5 @@
 package main.java.com.ohgiraffers.chap07.level02;
 
-import java.util.Arrays;
-
 public class Question {
 
     public static void main(String[] args) {
@@ -37,8 +35,6 @@ public class Question {
         avgSalary = totalSalary / avgCnt;
         System.out.println("평균 급여:" + avgSalary);
 
-
-
         /* Q2. 다음 조건에 맞는 클래스를 작성하고, 객체 배열을 생성하여 가장 높은 기록을 출력하세요.
          *
          * 복습 포인트:
@@ -61,10 +57,12 @@ public class Question {
         athletes[1] = new Athlete("선수2", 20);
         athletes[2] = new Athlete("선수3", 15);
 
-        int[] records = new int[3];
+        int maxRecord = 0;
         for (int i = 0; i < athletes.length; i++) {
-            records[i] = athletes[i].record;
+            if (athletes[i].record > maxRecord) {
+                maxRecord = athletes[i].record;
+            }
         }
-
+        System.out.println("최고 기록: " + maxRecord);
     }
 }
