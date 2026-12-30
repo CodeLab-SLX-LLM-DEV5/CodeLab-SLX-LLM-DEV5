@@ -1,4 +1,4 @@
-package com.ohgiraffers;
+package com.ohgiraffers.chap05;
 
 import java.util.Scanner;
 
