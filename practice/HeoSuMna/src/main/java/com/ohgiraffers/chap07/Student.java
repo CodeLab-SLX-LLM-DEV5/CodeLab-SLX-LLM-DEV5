@@ -1,12 +1,27 @@
 package com.ohgiraffers.chap07;
 
 public class Student {
-    String name;
-    int score;
+    private String name;
+    private int score;
 
     public Student(String name, int score) {
         this.name = name;
         this.score = score;
-        System.out.printf("이름: %s, 점수: %d\n",name ,score);
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getScore() {
+        return score;
+    }
+
+    public void setScore(int score) {
+        this.score = score;
     }
 }
